@@ -1,0 +1,18 @@
+# 密钥和凭证
+.env
+youtube_client_secrets.json
+youtube_tokens/
+
+# 生成的缓存文件
+__pycache__/
+*.pyc
+*.pyo
+
+# 本地数据文件
+footage_index.json
+stats_history.csv
+input_scripts.txt
+*.log
+
+# 输出目录（本地生成的视频/音频）
+outputs/
